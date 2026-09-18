@@ -13,10 +13,10 @@ verification status of everything in this repository.
       `a0216cc2cd1c7654a835e60614d4f41af8babb99`.
 - [x] Confirm `lane/renderer-shell` is already an ancestor of `main` at
       `9031897841225707c3095b8e6853ad1ceed83449`.
-- [ ] Complete the external archive and closeout proof before removing any redundant branch
-      or checkout metadata.
-- [ ] Preserve any newly discovered recoverable work on its owning branch, then integrate only
-      completed work into `main` and verify the remote ref.
+- [x] Create and verify the external archive before removing redundant branch or checkout
+      metadata. Archive: `C:\Users\cntow\OneDrive\OakKayBackups\material-ytdlp\zips\material-ytdlp-20260918T172529Z.7z`.
+- [x] Confirm there was no recoverable work to preserve, remove the integrated
+      `lane/renderer-shell` local and remote refs, and verify only `main` remains.
 
 ## Phase 0 — Foundation
 

@@ -12,11 +12,15 @@ checkout is clean on `main` at `a0216cc2cd1c7654a835e60614d4f41af8babb99`, and
 `origin/main` points at the same commit.
 
 There are no linked checkouts, no stashes, no uncommitted paths, no unmerged index entries,
-and no conflict markers. The repository has one additional local and remote branch,
-`lane/renderer-shell` at `9031897841225707c3095b8e6853ad1ceed83449`. That commit is an
-ancestor of `main`, so its content is already integrated. It is retained or removed only
-after the external archive and the ownership and ancestry checks recorded by the closeout
-pass.
+and no conflict markers. The redundant local and remote branch
+`lane/renderer-shell` at `9031897841225707c3095b8e6853ad1ceed83449` was removed after its
+tip was proven to be an ancestor of dewed `main`. No recoverable work was present on it.
+
+The required external archive was created and verified before removal at
+`C:\Users\cntow\OneDrive\OakKayBackups\material-ytdlp\zips\material-ytdlp-20260918T172529Z.7z`.
+It is a 536,213,550-byte 7z archive with 571 staged files and 480 Git administrative entries.
+The 7-Zip integrity test passed, every staged file was present, the two tracked submodule
+gitlinks were preserved through the index and `.git`, and 20,761 ignored paths were excluded.
 
 The two submodules are initialized and match the superproject pins: `vendor/ffmpeg` at
 `a1d17fdd28ba9e53c2257e782fd509fbf4848254` and `vendor/yt-dlp` at

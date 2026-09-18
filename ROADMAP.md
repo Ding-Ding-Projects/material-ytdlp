@@ -5,6 +5,19 @@ unticked items are not — see [`docs/completeness-inventory.md`](docs/completen
 for the per-feature evidence table and [`HANDOFF.md`](HANDOFF.md) for the current honest
 verification status of everything in this repository.
 
+## Maintenance state — 2026-09-18
+
+- [x] Fetch and inventory the primary checkout, all linked checkouts, local branches, remote
+      branches, stashes, submodules, index conflicts, and conflict markers.
+- [x] Confirm the primary `main` checkout is clean and matches `origin/main` at
+      `a0216cc2cd1c7654a835e60614d4f41af8babb99`.
+- [x] Confirm `lane/renderer-shell` is already an ancestor of `main` at
+      `9031897841225707c3095b8e6853ad1ceed83449`.
+- [ ] Complete the external archive and closeout proof before removing any redundant branch
+      or checkout metadata.
+- [ ] Preserve any newly discovered recoverable work on its owning branch, then integrate only
+      completed work into `main` and verify the remote ref.
+
 ## Phase 0 — Foundation
 
 - [x] Design reference checked in (`design/yt-dlp Studio.dc.html`,

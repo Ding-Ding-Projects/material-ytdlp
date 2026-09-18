@@ -3,6 +3,26 @@
 The current, factual state of this repository, written for whoever picks it up next. Everything
 below was verified by running it unless the line says otherwise.
 
+## 2026-09-18 ownership and recovery inventory
+
+This pass owns only the primary checkout at
+`C:\Users\cntow\Documents\GitHub\material-ytdlp` and every linked checkout discovered
+from it. `git fetch --all --prune` completed before any repository mutation. The primary
+checkout is clean on `main` at `a0216cc2cd1c7654a835e60614d4f41af8babb99`, and
+`origin/main` points at the same commit.
+
+There are no linked checkouts, no stashes, no uncommitted paths, no unmerged index entries,
+and no conflict markers. The repository has one additional local and remote branch,
+`lane/renderer-shell` at `9031897841225707c3095b8e6853ad1ceed83449`. That commit is an
+ancestor of `main`, so its content is already integrated. It is retained or removed only
+after the external archive and the ownership and ancestry checks recorded by the closeout
+pass.
+
+The two submodules are initialized and match the superproject pins: `vendor/ffmpeg` at
+`a1d17fdd28ba9e53c2257e782fd509fbf4848254` and `vendor/yt-dlp` at
+`81ecd58b1394793e6da9998cc19fdb45657f1685`. No release, unrelated family, or external
+deployment work was performed in this pass.
+
 ## What genuinely works, and how it was checked
 
 ### Both bundled binaries are built from pinned source
